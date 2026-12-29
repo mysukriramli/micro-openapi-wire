@@ -1,0 +1,1 @@
+{"commit_id": 66, "timestamp_utc": "2026-12-29T09:32:46.117913+00:00", "operation": "SCHEMA_DRIFT", "api_name": "cloudflare_api", "original_bytes": 17399069, "minified_bytes": 1359062, "reduction_pct": 92.18888091081196, "content_hash": "3bb7d962fc7c002f123bbf8c76a65b999abfb6386dab297dca4ca2d9799fb666"}
